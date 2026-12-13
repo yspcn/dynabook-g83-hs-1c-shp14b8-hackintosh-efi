@@ -23,7 +23,7 @@
 | **触控板 / 键盘** | I2C-HID `TOSB1001` / PS/2 `MSFT0001` | ✅（VoodooI2C + VoodooI2CHID + SSDT-TPAD + 亮度快捷键补丁） |
 | **固态硬盘** | NVMe SSD（SM2263EN/SM2263XT 等，已禁用 NVMeFix 避免冷启竞态） | ✅ |
 | **读卡器** | Realtek PCIe CardReader（`10EC:522A`） | ✅（BIOS / 系统支持） |
-| **睡眠与唤醒** | S0ix Modern Standby（同步上游 1.5.4） | ✅（S0ixStandby 0.9.2 + DeepIdleInputWake 1.1.1 + GPE `_L6F` 修复） |
+| **睡眠与唤醒** | S0ix Modern Standby（同步上游 1.5.4） | ✅（已实测接电合盖整夜正常唤醒、电池合盖整夜正常唤醒；S0ixStandby 0.9.2 + DeepIdleInputWake 1.1.1 + GPE `_L6F` 修复） |
 | **双系统** | macOS + Windows UEFI 双引导 | ✅（OpenCanopy + `CustomSMBIOSGuid = true`） |
 
 ---
