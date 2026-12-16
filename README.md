@@ -13,7 +13,7 @@
 |---|---|---|
 | **机型 / 主板** | dynabook G83/HS（单 C 口、板载 4GB + 可扩展内存槽，Tiger Lake-LP，BIOS 5.40） | ✅ |
 | **处理器** | Intel Core i5-1135G7（4C8T，Tiger Lake-UP3） | ✅（仿冒 Ice Lake `5QYH` + XCPM） |
-| **核显** | Intel Iris Xe Graphics 80EU（`8086:9A49`） | ✅（Dynabook WhateverXe 0.8.7 + Graphics 0.4.6 + 2-lane 补丁） |
+| **核显** | Intel Iris Xe Graphics 80EU（`8086:9A49`） | ✅（Dynabook WhateverXe 0.9.0 + Graphics 0.4.6 + 2-lane 补丁） |
 | **内屏面板** | **Sharp SHP14B8（LQ133M1JW41，13.3" 1920×1080 eDP）** | ✅（需配合 `scripts/repatch.sh` 一字节补丁） |
 | **无线网卡** | Intel Wi-Fi 6 AX201 160MHz（`8086:A0F0`） | ✅（ForbiddenItlwm 0.7.0-beta.4，支持 AirDrop） |
 | **蓝牙** | Intel Wireless Bluetooth（`8087:0026`） | ✅（IntelBluetoothFirmware 2.5.4 + BlueToolFixup + BTLEAdvFixup 0.9.13） |
@@ -37,7 +37,7 @@
 │   └── OC/
 │       ├── ACPI/          # 含 SSDT-RTCAWAC、SSDT-PNLF-XSPNLF、SSDT-TPAD、SSDT-G83-Brightness 及 S0ix 睡眠表
 │       ├── Drivers/       # OpenRuntime、OpenCanopy、HfsPlus、ResetNvramEntry
-│       ├── Kexts/         # Dynabook WhateverXe 0.8.7、ForbiddenItlwm、BTLEAdvFixup、S0ixStandby 0.9.2、DeepIdleInputWake 等
+│       ├── Kexts/         # Dynabook WhateverXe 0.9.0、ForbiddenItlwm、BTLEAdvFixup、S0ixStandby 0.9.2、DeepIdleInputWake 等
 │       ├── Resources/     # OpenCanopy 图形引导主题
 │       └── config.plist   # 已清空三码，默认关闭 -v 跑码，csr-active-config = 0x803
 ├── scripts/
@@ -92,7 +92,7 @@
 
 ## 致谢与上游参考
 
-- [xiananliu/g83-11gen-hackintosh-tahoe-efi](https://github.com/xiananliu/g83-11gen-hackintosh-tahoe-efi)（同步至 EFI 1.5.4：Dynabook WhateverXe 0.8.7、S0ixStandby 0.9.2、DeepIdleInputWake、GPE `_L6F` 中断风暴修复、亮度快捷键、TGLDmic）
+- [xiananliu/g83-11gen-hackintosh-tahoe-efi](https://github.com/xiananliu/g83-11gen-hackintosh-tahoe-efi)（同步至 EFI 1.5.4：Dynabook WhateverXe 0.9.0、S0ixStandby 0.9.2、DeepIdleInputWake、GPE `_L6F` 中断风暴修复、亮度快捷键、TGLDmic）
 - [Yuanwenfei/dynabook-G83-EFI-LQ133M1JW41](https://github.com/Yuanwenfei/dynabook-G83-EFI-LQ133M1JW41)（Sharp LQ133M1JW41 / SHP14B8 eDP 链路训练取证与 `repatch.sh` 一字节补丁）
 - [b00t0x/WhateverXe](https://github.com/b00t0x/WhateverXe) & [WhateverXe-Graphics](https://github.com/b00t0x/WhateverXe-Graphics)
 - [Acidanthera](https://github.com/acidanthera)（OpenCore、Lilu、VirtualSMC、AppleALC 等）

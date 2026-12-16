@@ -1309,7 +1309,7 @@
 				<key>BundlePath</key>
 				<string>WhateverXe.kext</string>
 				<key>Comment</key>
-				<string>V0.8.7 | WhateverXe 0.8.7 Dynabook RELEASE</string>
+				<string>V0.9.0 | WhateverXe 0.9.0 Dynabook RELEASE</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -1627,7 +1627,7 @@
 				AAAAAAAAAAAAAAAAAAA=
 				</data>
 				<key>boot-args</key>
-				<string>keepsyms=1 -allow3d -disablegfxfirmware -igfxdvmt -vi2c-force-polling alcid=11 TSC_sync_margin=0 -wex-cdclk-sanitize -wex-edp-rate-auto -wex-blfix -wex-dcoff -wex-hdmi-clock600 -wex-hdmi-scdc-write -tgldmic -wex-tgl-va-fallback -wex-tgl-va-sites=1 -wex-tgl-fix-memory-leak -wex-edp-fix-training -btleadv -s0ixd3 -s0ixishpm s0ixishdelay=240 -s0ixhdapm s0ixhdapg=0 -s0ixlans0ix -s0ixpwrbtnwake -s0ixecfilter s0ixecignore=11, -s0ixrtsxpm -s0ixlanphyreach -s0ixwifipm -s0ixlanpm -itlwmlidwake amfi_get_out_of_my_way=1</string>
+				<string>keepsyms=1 -allow3d -disablegfxfirmware -igfxdvmt -vi2c-force-polling alcid=11 TSC_sync_margin=0 -wex-cdclk-sanitize -wex-tgl-edp-keep -wex-blfix -wex-dcoff -wex-hdmi-clock600 -wex-hdmi-scdc-write -tgldmic -wex-tgl-va-fallback -wex-tgl-va-sites=1 -wex-tgl-fix-memory-leak -wex-edp-fix-training -btleadv -s0ixd3 -s0ixishpm s0ixishdelay=240 -s0ixhdapm s0ixhdapg=0 -s0ixlans0ix -s0ixpwrbtnwake -s0ixecfilter s0ixecignore=11, -s0ixrtsxpm -s0ixlanphyreach -s0ixwifipm -s0ixlanpm -itlwmlidwake amfi_get_out_of_my_way=1</string>
 				<key>csr-active-config</key>
 				<data>
 				AwgAAA==
